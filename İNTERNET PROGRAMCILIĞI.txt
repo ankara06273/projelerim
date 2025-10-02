@@ -1,0 +1,344 @@
+İNTERNET PROGRAMCILIĞI 2. HAFTA:
+
+
+
+PHP?
+
+
+
+-HTML kodları içerisine gömülmüş bir script dildir.
+
+SCRİPT DİL? --> Başka bir dilin içerisinde yazılan küçük parçacıklardır.
+
+-PHP kendi yorumlayıcısıyla birlikte kullanılır.
+
+
+
+PHP-HTML KOD DÖNÜŞÜMÜ AŞAĞIDAKİ GİBİDİR;
+
+<html>
+
+<head>
+
+<title></title>
+
+</head>
+
+<body>
+
+<?php
+
+ECHO "BİLİŞİM TEKNOLOJİLERİ" ----------> BİLİŞİM TEKNOLOJİLERİ OLARAK EKRANA YAZDIRILIR. HTML KODLARI GÖRÜNMEZ SADECE PHP KODLARI GÖRÜNTÜLENEBİLİR.
+
+?>
+
+</body>
+
+</html>
+
+
+
+
+
+4 FARKLI ŞEKİLDE KULLANILIR:
+
+Kısa stil: <? buraya php kodları yazılacak. ?>
+
+Xml stili: <?php php kodları yazılacak. ?>
+
+
+
+PRİNTF: ÇIKTI ANLAMINA GELİR. (ekrana yazdırma)
+
+ECHO:  ÇIKTI ANLAMINA GELİR.  (ekrana yazdırma)
+
+
+
+ÖRNEK1:
+
+
+
+<html>
+
+<head><title></title></head><body>
+
+<?php printf("İLK PHP SAYFAMI HAZIRLIYORUM.")
+
+</body>
+
+</html>
+
+-----> bu php sayfamızın çıktısı ise: "İLK PHP SAYFAMI HAZIRLIYORUM." şeklinde olacaktır.
+
+
+
+
+
+ÖRNEK2: For komutuyla ekrana 1den 10a kadar olan sayıları yazdıralım.
+
+<html>
+<body>
+
+<?php
+
+for ($i=1; $i<=10; $i++)
+
+{
+
+	echo  $i;
+	echo "<br>";
+
+	echo "merhaba";
+
+}
+
+?>
+
+
+
+</body>
+
+</html>
+
+
+
+-------> ÇÖZÜMÜ: 12345678910 OLACAKTIR.
+
+
+
+
+PHP DİLİNİN AVANTAJ VE DEZAVANTAJLARI:
+AVANTAJLARI:
+
+* Çok hızlı çalışan bir dildir.
+* öğrenilmesi kolay bİr dildir.
+* kod yazımı yaygın programlama dillerine benzer.
+* rahat ve hızlı kodlanabilir.
+* derlenmesine gerek yoktur.
+* html kodları arasına yerleştirilir.
+* internette büyük geliştirici topluluklarına sahiptir.
+* web sunucusu olarak "apache" sunucusu kullanıldığında yüksek performans gösterir.
+* başka web sunucularında çalışabilmektedir.
+
+
+
+DEZAVANTAJLARI:
+
+* Yapılan basit bir hata kolaylıkla birçok sayfada soruna yol açabilir.
+* dikkat gerektiren bir dildir.
+* bir script dili olduğundan, detaylı ve büyük programlardan cevap alma süresi uzayabilir.
+* güncellenmek istenildiğinde sunucu ile eş zamanlı derlenmesi gerekmektedir.
+
+
+
+BAZI TANIMLAR:
+---------------
+
+
+
+1. Cript: html kodları arasına yerleştirilen küçük kodlardır.
+2. Sunucu(server): bir ağ üzerinde bir bilgiyi farklı kullanıcılara dağıtan donanıma veya yazılıma verilen genel isimdir.
+3. İstemci(client): bir ağ üzerinde sunucu bilgisayarlarından hizmet alan kullanıcı bilgisayarlardır.
+4. İnteraktif: Etkileşimli,kullanılabilir.
+5. Uzantı: Dosyaların türünü belirleyen "." işaretinden sonra gelen bölümdür.
+6. Configure(conf): yapılandrmak
+7. Next: ileri
+8. Localhost: tüm bilgisayarların kendi yerel alan adı.
+9. Password: şifre
+10.User: kullanıcı
+11.Login: giriş, oturum açma
+12.Msi:çalıştırılabilir kurulum dosyası (ör.apache gibi)
+
+
+// DEĞİŞKENLERİ BELİRLERKEN BAŞINA "$" SİMGESİ KONULMALIDIR.
+// DEĞİŞKENLER TÜRKÇE KARAKTERLER HARİÇ HARF YA DA "_" İŞARETİYLE BAŞLAYABİLİR.
+// DEĞİŞKEN ADI İÇERİSİNDE RAKAM BULUNABİLİR AMA RAKAMLA BAŞLAYAMAZ!
+// DEĞİŞKEN İÇERİSİNDE "_" İŞARETİ HARİÇ BAŞKA SEMBOL KULLANILAMAZ.
+// DEĞİŞKENLERE ATAMA YAPILIRKEN "=" (EŞİTTİR) İŞARETİ KULLANILIR.
+// DEĞİŞKEN TİPİ BELİRLEMEDEN DEĞİŞKENE DOĞRUDAN BİR DEĞER ATANABİLİR.
+
+TIRNAK İŞARETİ KULLANIMLARI:
+A) Kodu çağırmak istiyorsam ÇİFT TIRNAK ile,
+B) Aynen yerine yerleştir dersem TEK TIRNAK içerisinde gösterilir.
+
+
+STRİNG İFADELERİ TEK YA DA ÇİFT TIRNAK OLARAK KULLANILABİLMEKTEDİR.
+
+
+PHPİNFO: Kullandığımız yazılımın özelliğini ekranda gösterir.
+
+DEĞİŞKENLERİN ÖZELLİKLERİ
+ -----------------------------
+
+
+* Değişkenler verileri bellekte tutmak için kullanılır.
+* her tanımlanan değişken, bellekte belli bir yer kaplar.
+* değişken içerisinde programın herhangi bir yerinde farklı değerler atanabilir, içerisinde değer bulunan bir değişkene yeni bir değer atandığında eski değeri kaybolur, yerine bu yeni değer tutunur. Değişken adını da bu yüzden alır.
+
+
+DOĞRU DEĞİŞKEN TANIMLAMA ÖRNEKLERİ:
+-----------------------------------
+
+
+
+$sayi\_1 = 453;   -------->(rakamla değil harfle başlamış ve sonunda noktalı virgül var.) +
+$isim = "hasan"; -------->(çift tırnak içerisinde string tanımlamış ve noktalı virgül var)+
+$boy = 1.78; ---------> (ondalık belirtirken virgül yerine nokta kullanmış ve noktalı virgül var)+
+
+
+
+ÖRNEK3:
+<?php
+ 
+
+$i="merhaba";
+$j="$i dünya";
+echo $j;
+
+
+?>
+ÇÖZÜM: $İ $J İÇERİSİNDE TANIMLI OLDUĞUNDAN BİRBİRİNİ ÇAĞIRIR VE ÇIKTI: "MERHABA DÜNYA" OLUR.
+
+
+
+
+DİZİ TİPİNDEKİ DEĞİŞKENLER:
+---------------------------
+
+$dizi\[anahtar] = değer;
+
+
+DİKKAT!!! ---> Dizi oluştururken kullanılan anahtar sayısal ve karakter dizisi olabilir ama negatif olamaz!
+
+
+
+DİZİ TİPİNDEKİ DEĞİŞKENLER ÖRNEĞİ:4
+------------------------------------
+
+
+
+<?php
+$gun\[0] = "pazartesi";
+$gun\[1] = "salı";
+$gun\[2] = "çarşamba";
+$gun\[3] = "perşembe";
+$gun\[4] = "cuma";
+?>
+
+
+
+YUKARIDA TEK BOYUTLU BİR DİZİ TANIMLAMASI YAPILMIŞTIR.
+
+İKİ BOYUTLU DİZİ TANIMLAMASI ÖRNEĞİ:5
+-------------------------------------
+
+
+<?php
+$araba\["bmw"]\["renk"]  = "kırmızı";
+$araba\["bmw"]\["model"] =  2007;
+$araba\["fiat"]\["renk"] = "beyaz";
+$araba\["fiat"]\["model"]=  2005;
+?>
+
+
+
+dizilerde kullanılan anahtarlarda karakter dizisi kullanıldığında mutlaka çift tırnak içine yazılmalıdır.
+
+
+$araba\[bmw]\[renk] = "kırmızı";
+tanımlaması yanlıştır.
+
+
+
+
+
+NESNELER:
+
+Herhangi bir sınıf (class) yazıldıktan sonra o sınıfa ait tanımlanan değişkenledir. Tanımlandıkları sınıfların özellik ve fonksiyonlarına göre bu değişkenler üzerinden ulaşılabilir.
+
+
+ÖRNEK KOD:
+   <?php class araba {
+functıon mesaj()
+
+{
+	echo "motorlu taşıt";
+	}
+	}$mercedes = new araba;
+        $mercedes - > mesaj()
+   ?>
+
+
+
+
+
+
+
+SETTYPE:
+
+*  Değişkenler arasında tür ataması yaparken kullanılır.
+*  settype() bir değişkenin tipini değiştirmeye yarar.
+
+
+ÖRNEK:
+------
+
+
+
+<?php
+$degişken = 6.90;
+settype($degişken,integer);
+print $degişken
+?>
+
+
+
+
+GETTYPE:
+
+* Bir değişkenin ne tür bir değişken olduğunu belirler.
+* gettype() değişkenin mevcut tipini öğrenmek için kullanılır.
+
+ 
+
+
+
+ÖRNEK:
+------
+
+
+<?php
+$age = 25;
+echo gettype($age); // --> "integer"
+
+
+$name = "ali";
+echo gettype($name); // --> "string";
+
+
+
+$isActive = true;
+echo gettype($isActive); // --> "boolean";
+?>
+
+    
+
+
+
+gettype & settype örneği:
+-------------------------
+
+
+
+<?php
+$number = "123";
+echo gettype($number); // --> "string"
+
+
+
+settype($number, "integer");
+echo gettype($number); // --> "integer"
+echo $number ; // --> 123
+
+?>
+
